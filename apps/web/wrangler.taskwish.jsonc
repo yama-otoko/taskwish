@@ -9,11 +9,11 @@
   "preview_urls": false,
   "routes": [
     {
-      "pattern": "taskwish.ai/*",
+      "pattern": "dev.taskwish.ai/*",
       "zone_name": "taskwish.ai"
     },
     {
-      "pattern": "www.taskwish.ai",
+      "pattern": "dev.taskwish.ai",
       "custom_domain": true
     }
   ],

@@ -9,7 +9,7 @@
   "preview_urls": false,
   "routes": [
     {
-      "pattern": "cloud.taskwish.ai",
+      "pattern": "dev.taskwish.ai",
       "custom_domain": true
     }
   ],
