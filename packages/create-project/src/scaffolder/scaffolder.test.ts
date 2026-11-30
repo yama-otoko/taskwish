@@ -118,6 +118,13 @@ describe("Scaffolder.createProject", () => {
       "src/options-analyst/options-analyst.test.ts",
     ],
     [
+      "polymarket",
+      "src/polymarket/list-markets.ts",
+      "listMarkets",
+      ["Polymarket"],
+      "src/polymarket/polymarket.test.ts",
+    ],
+    [
       "ai-bubble-hedge",
       "src/ai-bubble-hedge/evaluate-ai-bubble-hedge.ts",
       "evaluateAiBubbleHedge",
@@ -219,6 +226,7 @@ describe("Scaffolder.createProject", () => {
         template === "freight-operator" ||
         template === "options-analyst" ||
         template === "ai-bubble-hedge" ||
+        template === "polymarket" ||
         template === "cournot-competition" ||
         template === "equipment-diagnostician" ||
         template === "open-banking" ||

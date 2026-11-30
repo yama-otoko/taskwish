@@ -18,6 +18,7 @@ export const TEMPLATE_NAMES = [
   "freight-operator",
   "options-analyst",
   "ai-bubble-hedge",
+  "polymarket",
   "cournot-competition",
   "equipment-diagnostician",
   "open-banking",
@@ -99,6 +100,7 @@ export const { createProject } = actor()
         template !== "freight-operator" &&
         template !== "options-analyst" &&
         template !== "ai-bubble-hedge" &&
+        template !== "polymarket" &&
         template !== "cournot-competition" &&
         template !== "equipment-diagnostician" &&
         template !== "open-banking" &&
@@ -341,6 +343,11 @@ export const { createProject } = actor()
               label: "Options analyst",
               description:
                 "Symbolically verified option Greeks explained by OpenAI",
+            },
+            {
+              value: "polymarket",
+              label: "Polymarket",
+              description: "Browse live prediction markets and outcome prices through the public Gamma API",
             },
             {
               value: "ai-bubble-hedge",
